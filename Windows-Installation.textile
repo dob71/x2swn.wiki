@@ -12,7 +12,7 @@ The Windows installation steps are outlined below.
 
 [[images/winsetup/Image3.jpg]]
 
-4. If you do not yet have the Arduino drivers for you printer installed choose yor board type (or several of them). At the end of the setup the drivers will be installed and you will receive a warning from Windows that the drivers files are not signed. Let it continue when that warning appears. The driver files will be "pre-installed" and when you connect your printer Windows will automatically find and install the appropriate driver. At that point a serial port will be assigned to your printer. You'll need to know the name of that port to tell the Printer manager software (Pronterface) what port to use to conct to your printer. The name of the serial port Windows assignes can be found by examining the _Ports_ branch in the "[Device Manager](http://www.computerhope.com/issues/ch000833.htm)" tree.
+4. If you do not yet have the Arduino drivers for you printer installed choose yor board type (or several of them). At the end of the setup the drivers will be installed and you will receive a warning from Windows that the drivers files are not signed. Let it continue when that warning appears. The driver files will be "pre-installed" and when you connect your printer Windows will automatically find and install the appropriate driver. At that point a serial port will be assigned to your printer. You'll need to know the name of that port to tell the Printer manager software (Pronterface) what port to use to conct to your printer. The name of the serial port Windows assignes can be found by examining the _Ports_ branch in the "Device Manager":http://www.computerhope.com/issues/ch000833.htm tree.
 
 [[images/winsetup/Image4.jpg]]
 
@@ -33,6 +33,6 @@ The Windows installation steps are outlined below.
 [[images/winsetup/Image9.jpg]]
 [[images/winsetup/Image10.jpg]]
 
-9. Choose "Launch x2sw" in order to start the profile manager and/or Proterface after the installation and click the _Finis_ button. The _x2Profiler_ will be started if it is the first time you ever install the bundle under the current user account. See the _x2Profiler_ page here on GitHub or read the on-the-screen information the for further instractions.
+9. Choose "Launch x2sw" in order to start the profile manager and/or Proterface after the installation and click the _Finis_ button. The _x2Profiler_ will be started if it is the first time you ever install the bundle under the current user account. See the _x2Profiler_ page here on GitHub or read the on-the-screen information for further instractions.
 
 [[images/winsetup/Image11.jpg]]
