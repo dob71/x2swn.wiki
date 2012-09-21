@@ -1,0 +1,7 @@
+The **X2SW** supports the following platforms:
+* Windows - (precompiled binaries installer, running from sources)
+* Linux - (precompiled binaries, running from sources)
+* Mac - (running from sources)
+
+Note: running from sources is possible for the platforms where each individual component of the bundle is supported. That, in general, means support for Python, Perl, wx, and several other dependencies described in the readme files of each of the packages. 
+
