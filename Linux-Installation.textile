@@ -11,6 +11,6 @@ _tar -xzvf /download_path/x2sw_vX.X.X.X.tgz_ command.
 
 * Change directory to the _x2sw_ and run _x2start_. By default it launches the Pronterface application. If it is the first time you start Pronterface under the user account the _x2Profiler_ wizard will be displayed and you'll be guided through the process of selecting and deploying a profile for your printer.
 
--------
+***
 ~1. Syntax: _x2start [console] [pronterface|slic3r|skeinforge]_
 Starting with no options launches Pronterface. The "console" keyword forces the application to stay attached to the console.~
