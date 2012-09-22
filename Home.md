@@ -12,6 +12,7 @@ See the following pages for more information:.
 2. [[Windows Installation]]
 3. [[Linux Installation]]
 4. [[Running from Sources]]
-5. [[Sharing Printer Profiles]]
-6. [[X2 Advanced Features]]
+5. [[x2Profiler]]
+6. [[Sharing Printer Profiles]]
+7. [[X2 Advanced Features]]
 
