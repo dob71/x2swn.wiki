@@ -1,0 +1,8 @@
+The x2Profiler wizard helps to select and deploy profiles for your printer. 
+[[images/profiler/Image1.jpg]]
+[[images/profiler/Image2.jpg]]
+[[images/profiler/Image3.jpg]]
+[[images/profiler/Image4.jpg]]
+[[images/profiler/Image5.jpg]]
+[[images/profiler/Image6.jpg]]
+[[images/profiler/Image7.jpg]]
