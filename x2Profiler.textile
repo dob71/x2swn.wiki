@@ -1,8 +1,28 @@
-The x2Profiler wizard helps to select and deploy profiles for your printer. 
+The x2Profiler wizard helps to select and deploy profiles for your printer. It guides you through the following steps.
+
+1. This page allows to choose either to select the profiles from the local or online GIT repository. The local GIT repository is expected to be under _.x2sw_ directory in the _X2SW_ bundle folder.
+
 [[images/profiler/Image1.jpg]]
+
+2. If you choose the online repository the download page will show the progress and/or the result of the online repository download.
+
 [[images/profiler/Image2.jpg]]
+
+3. At this step you can select a X2SW profile for your printer. The profiles are arranged in a tree structure. Each profile has a description provided by its author. The profiles might contain configuration files for all or some of the various software packages of the the X2SW bundle. The content of thos files might determine what features are enabled or disabled. For example the _x2_ profiles enable the dual extrusion features in Pronterface UI that are not accessible if a Makerbot CupCake profile is selected. 
+You'll need to select a profile to proceed to the next page.
+
 [[images/profiler/Image3.jpg]]
+
+4. The "_local_" or "_in-place_" profile storage mode can be turned on or off. The setting is chosen per user account. The local mode forces all the X2SW components to store and look for their configuration files under _.x2sw_ directory in the installation folder. If the mode is _off_ the files will be stored under _.x2sw_ in the user home directory. Depending on the mode chosen you might be able to either share the same for all or use specific profile for each X2SW software installations running from under your user account. The profile _Deployment Path_ for the mode chosen is displayed at the top of the page (highlighted). If you are only interested in using the _x2Profiler_ wizard to change the storage mode then it can be closed as soon as the desired checkbox state is set. Example:
+In place mode is off:
 [[images/profiler/Image4.jpg]]
+In-place mode is on:
 [[images/profiler/Image5.jpg]]
+
+5. Confirm the request to deploy if you'd like to proceed. Note that when you deploy the new profile all the files under the chosen deployment path will be deleted and the selected profile files will be copied there. 
+
 [[images/profiler/Image6.jpg]]
+
+6. The last window shows the result of the file deployment process.
+
 [[images/profiler/Image7.jpg]]
