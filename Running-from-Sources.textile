@@ -1,5 +1,0 @@
-The _X2SW_ repository can be used to run the included applications from sources. The following basic steps are to be performed to run from sources.
-* Install GIT (use the instruction here on GitHub).
-* Choose the location where 
-* Clone the _x2swn_ repository to a folder where you'll keep all the files. s the following commands: git clone --recurse 
-Running from sources requires installation of all the dependencies of the included software packages. 

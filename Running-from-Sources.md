@@ -1,0 +1,8 @@
+The _X2SW_ repository can be used to run the included applications from sources. The following basic steps are to be performed to run from sources.
+* Install GIT (use the instruction here on GitHub in needed).
+* Choose the location where the software is going to be stored on your system an go to that directory.
+* Clone the main _x2swn_ GIT repository using the following command: _git clone --recurse https://github.com/dob71/x2swn.git_
+* Install all the Prinrun dependencies (see https://github.com/dob71/x2swn/blob/master/README.printrun for details).
+* Install and compile slic3r (see https://github.com/alexrj/Slic3r/wiki/Documentation for instructions for your platform).
+* Install the latest version of the Dulwich (see http://www.samba.org/~jelmer/dulwich/ for details).
+* Start the Printrun UI (_proterface,py_) and follow the instructions as the _x2Profiler_ is brought up and guides you through the printer profiles selection if it is the first time you run Printrun that came with the _X2SW_ bundle.
