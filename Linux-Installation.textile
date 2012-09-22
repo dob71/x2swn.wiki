@@ -1,4 +1,4 @@
-The Linux binary bundle comes in gzipped tar file named. Here are the basic instalation steps for Linux binary distribution.
+The Linux binary bundle comes in gzipped tar file. Here are the basic instalation steps for Linux binary distribution.
 
 * "Download":https://github.com/dob71/x2swn/downloads the latest _x2sw_vX.X.X.X.tgz_ file.
 
