@@ -1,6 +1,6 @@
 The x2Profiler wizard helps to select and deploy the X2SW profile for your printer. It guides you through the following steps.
 
-1. This page allows choosing what GIT repository to get the profiles from. You can choose the local or online repository. The local GIT repository is expected to be under .x2sw directory in the X2SW bundle folder (note that the binary packages contain a snapshot of the profiles repository). The online profiles repository is here: https://github.com/dob71/x2sw_profiles
+1. This page allows choosing what GIT repository to get the profiles from. You can choose the local or online repository. The local GIT repository is expected to be under _.X2sw_ directory in the X2SW bundle folder (note that the binary packages contain a snapshot of the profiles repository). The online profiles repository is here: https://github.com/dob71/x2sw_profiles
 
 [[images/profiler/Image1.jpg]]
 
