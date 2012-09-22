@@ -8,8 +8,7 @@ The x2Profiler wizard helps to select and deploy profiles for your printer. It g
 
 [[images/profiler/Image2.jpg]]
 
-3. At this step you can select a X2SW profile for your printer. The profiles are arranged in a tree structure. Each profile has a description provided by its author. The profiles might contain configuration files for all or some of the various software packages of the the X2SW bundle. The content of thos files might determine what features are enabled or disabled. For example the _x2_ profiles enable the dual extrusion features in Pronterface UI that are not accessible if a Makerbot CupCake profile is selected. 
-You'll need to select a profile to proceed to the next page.
+3. At this step you can select a X2SW profile for your printer. The profiles are arranged in a tree structure. Each profile has a description provided by its author. The profiles might contain configuration files for all or some of the various software packages of the the X2SW bundle. The content of those files might determine what features are enabled or disabled. For example the _x2_ profiles enable the dual extrusion features in Pronterface UI that are not accessible if a Makerbot CupCake profile is selected. You'll need to select a profile to proceed to the next page.
 
 [[images/profiler/Image3.jpg]]
 
@@ -19,7 +18,7 @@ In place mode is off:
 In-place mode is on:
 [[images/profiler/Image5.jpg]]
 
-5. Confirm the request to deploy if you'd like to proceed. Note that when you deploy the new profile all the files under the chosen deployment path will be deleted and the selected profile files will be copied there. 
+5. Confirm the request to deploy if you'd like to proceed. Note that when you deploy the new profile all the files under the chosen deployment path will be deleted and the selected profile files will be copied there. The deployment operation starts when you proceed to the next wizard page.
 
 [[images/profiler/Image6.jpg]]
 
