@@ -4,7 +4,7 @@ The bundle main components are [Printrun](https://github.com/kliment/Printrun), 
 
 The configuration for specific printer (if available in the online or pre-installed profiles repository) can be retrieved using _x2Profiler_ app that is integrated with the Printrun UI version included in the bundle.
 
-The software installer for MS Windows (XP, Vista, Win7...) and binary package for Linux are available. The Windows installer takes care of all the software setup steps from Arduino drivers pre-install to the software configuration profiles. 
+The software installer for MS Windows (XP, Vista, Win7...) and binary package for Linux are available. The Windows installer takes care of all the software setup steps from the Arduino drivers pre-install to the software configuration profiles. 
 
 See the following pages for more information:.
 
