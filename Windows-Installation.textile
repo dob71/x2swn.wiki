@@ -20,7 +20,7 @@ The Windows installation steps are outlined below.
 
 [[images/winsetup/Image6.jpg]]
 
-6. Choose either to create a desktop icon for Pronterface or not.
+6. Choose whether to create a desktop icon for Pronterface or not.
 
 [[images/winsetup/Image7.jpg]]
 
@@ -33,6 +33,6 @@ The Windows installation steps are outlined below.
 [[images/winsetup/Image9.jpg]]
 [[images/winsetup/Image10.jpg]]
 
-9. Choose "Launch x2sw" in order to start the profile manager and/or Proterface after the installation and click the _Finish_ button. The _x2Profiler_ will be started if it is the first time you ever install the bundle under the current user account. See the _x2Profiler_ page here on GitHub or read the on-the-screen information for further instractions.
+9. Choose "Launch x2sw" in order to start the profile manager and/or Proterface after the installation and click the _Finish_ button. The _x2Profiler_ will be started if it is the first time you ever install the bundle under the current user account. See the _x2Profiler_ page here on GitHub or read the on-the-screen information for further instructions.
 
 [[images/winsetup/Image11.jpg]]
