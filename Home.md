@@ -2,9 +2,9 @@
 
 The latest version binaries are available for download here: https://github.com/dob71/x2swn/downloads
 
-The bundle main components are [Printrun](https://github.com/kliment/Printrun), [Skeinforge](http://fabmetheus.crsndoo.com/wiki/index.php/Skeinforge) and [Slic3r](http://slic3r.org/). All the three packages are tightly integrated and can be easily deployed and configured. 
+The bundle main components are [Printrun](https://github.com/kliment/Printrun), [Skeinforge](http://fabmetheus.crsndoo.com/wiki/index.php/Skeinforge) and [Slic3r](http://slic3r.org/). All the three components are tightly integrated into a single software package that significantly simplifies the process of setting up and managing the software. 
 
-The configuration for specific printer (if available in the online or pre-installed profiles repository) can be retrieved using _x2Profiler_ app that is integrated with the Printrun UI version included in the bundle.
+The configuration files for the specific printer model (if available in the online or pre-installed profiles repository) might be retrieved using _x2Profiler_ app that is integrated with the Printrun UI version included in the bundle. The software profiles might be shared with other X2SW bundle users through the online profiles repository hosted on GitHub.
 
 The software installer for MS Windows (XP, Vista, Win7...) and binary package for Linux are available. The Windows installer takes care of all the software setup steps from the Arduino drivers pre-install to deploying the software configuration profiles. 
 
