@@ -1,4 +1,4 @@
-There are a few advanced features that made it to the version of the software included with X2SW, but not available in the original packages. Those are mostly the special features for dual extrusion (X2SW was initially created for that), integrating the packages and/or making them work together better. 
+There are a few features and modifications that made it to the version of the software included with X2SW, but not available in the original packages. Those are mostly the special features for dual extrusion (X2SW was initially created for that), integrating the packages and/or making them work together better. 
 
 ## As of X2SW v1.1.0.1
 ### Pronterface
@@ -8,6 +8,7 @@ There are a few advanced features that made it to the version of the software in
 * Switching between Slic3r and Skeinforge (requires special .pronsolerc file);
 * Fix for handling checksum errors and retransmits;
 * Fix for Arduino reset not working (at least under Windows);
+* Modified UI logic for interactions between starting/stopping/restarting/pausing/resuming prints;
 * Event macros for using in .prosolerc file:  OnConnect, OnDisconnect, OnReset, OnSetExt0, OnSetExt1;
 * X2SW profiles handling and x2Profiler application;
 
