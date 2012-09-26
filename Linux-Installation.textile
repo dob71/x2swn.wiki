@@ -7,7 +7,7 @@ The Linux binary bundle comes in gzipped tar file. Here are the basic instalatio
 * Go to the folder chosen for the x2sw files and untar the binary distribution by runing
 _tar -xzvf /download_path/x2sw_vX.X.X.X.tgz_ command.
 
-* The _x2sw_ folder will be created and populated with the bundle files. There will be a subfolder _x2sw/x2swbin_ containing all the binary distribution files and the _x2sw/x2start_ file that can be used to start the installed applications. ^1^
+* The _x2sw_ folder will be created and populated with the bundle files. There will be _x2sw/x2swbin_ subfolder containing all the binary distribution files and the _x2sw/x2start_ file that can be used to start the installed applications. ^1^
 
 * Change directory to the _x2sw_ and run _x2start_. By default it launches the Pronterface application. If it is the first time you start Pronterface under the user account the _x2Profiler_ wizard will be displayed and you'll be guided through the process of selecting and deploying a profile for your printer.
 
