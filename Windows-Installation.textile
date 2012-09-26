@@ -28,7 +28,7 @@ The Windows installation steps are outlined below.
 
 [[images/winsetup/Image8.jpg]]
 
-8. Observe the progress and if choose to install Arduino drivers. The Arduino INF files are not signed. Let Windows proceed when the unsigned drivers warning dialog appears.
+8. Observe the progress. The Arduino INF files are not signed. Let Windows proceed when the unsigned drivers warning dialog appears.
 
 [[images/winsetup/Image9.jpg]]
 [[images/winsetup/Image10.jpg]]
