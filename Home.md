@@ -1,3 +1,4 @@
+[[images/collage_medium.jpg|float|align=right]]
 **X2SW** is a bundle designed to simplify the process of setting up the software and profiles for all kinds of RepRap 3D Printers.
 
 The latest version binaries are available for download here: https://github.com/dob71/x2swn/downloads
