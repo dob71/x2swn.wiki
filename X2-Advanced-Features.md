@@ -2,7 +2,7 @@ There are a few features and modifications that made it to the version of the so
 
 ## As of X2SW v1.1.0.3
 ### Slic3r
-* Using presets selected in Slic3r GUI (stored in slic3r.ini file) as defaults when slicing from the command line. That change allows to configure Slic3r presets using Printrun "Skeiner Settings" menu and then slice directly from the Printrun UI. Before that the slicing with non-default Slic3r presets was only possible from its GUI and required manually opening the generated G-code file from  Printrun UI. 
+* Using presets selected in Slic3r GUI (stored in slic3r.ini file) as defaults when slicing from the command line. That change allows to configure Slic3r presets using Printrun "Slicing Settings" menu and then slice directly from the Printrun UI. Before that the slicing with non-default Slic3r presets was only possible from its GUI and required manually opening the generated G-code file from  Printrun UI. 
 
 ## As of X2SW v1.1.0.1
 ### Pronterface
