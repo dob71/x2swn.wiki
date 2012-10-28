@@ -13,6 +13,8 @@ _tar -xzvf /download_path/x2sw_vX.X.X.X.tgz_ command.
 
 * Change directory to the _x2sw_ and run _x2start_. By default it launches the Pronterface application. If it is the first time you start Pronterface under the user account the _x2Profiler_ wizard will be displayed and you'll be guided through the process of selecting and deploying a profile for your printer.
 
+* Set up the USB-Serial device name for your printer in the Pronterface application UI. The USB-serial devices are assigned names /dev/ttyUSB# or /dev/ttyACM#. If you have more than one such device Arduino web site recommends using udev magic to help finding the proper name.
+
 ***
 ~1. Syntax: _x2start [console] [pronterface|slic3r|skeinforge]_
 Starting with no options launches Pronterface. The "console" keyword forces the application to stay attached to the console.~
