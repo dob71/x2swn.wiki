@@ -1,5 +1,7 @@
 Latest version:
+
 Windows Installer: http://sourceforge.net/projects/x2sw/files/x2sw_win_1.1.0.5.exe/download
+
 Linix binary: http://sourceforge.net/projects/x2sw/files/x2sw_1.1.0.5.tgz/download
 
 Previous version(s):
