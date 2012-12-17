@@ -18,4 +18,4 @@ See the following pages for more information:
 5. [[x2Profiler]]
 6. [[Sharing Printer Profiles]]
 7. [[X2 Advanced Features]]
-
+8. [[Downloads]]
