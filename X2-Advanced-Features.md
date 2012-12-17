@@ -1,5 +1,9 @@
 There are a few features and modifications that are present in the versions of the software coming with the X2SW bundle, but not available in the original packages. Those are mostly the special features for dual extrusion (X2SW was initially created for that), integrating the packages and/or making them work together better. 
 
+## As of X2SW v1.1.0.5
+### Pronterface
+* The x2Profiler application allows to select profiles from heads of local and remotes/origin branches (in addition to tags). The UI only shows branches and tags with 2 or or more levels in the path (i.e. "foo/bar", not just "bar" or "master").
+
 ## As of X2SW v1.1.0.3
 ### Slic3r
 * The presets selected in Slic3r GUI (stored in slic3r.ini file) are used as defaults when slicing from the command line. That change allows to configure Slic3r presets using Printrun "Slicing Settings" menu and then slice directly from the Printrun UI. Before that the slicing with non-default Slic3r presets was only possible from its GUI and required manually opening the generated G-code file from  Printrun UI. 
