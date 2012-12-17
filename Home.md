@@ -1,7 +1,7 @@
 [[images/collage_medium.jpg|float|align=right]]
 **X2SW** is a bundle designed to simplify the process of setting up the software and profiles for all kinds of RepRap 3D Printers.
 
-The latest version binaries are available for download here: https://github.com/dob71/x2swn/downloads
+The latest version binaries are available for download through this page: http://github.com/dob71/x2swn/wiki/Downloads
 
 The bundle main components are [Printrun](https://github.com/kliment/Printrun), [Skeinforge](http://fabmetheus.crsndoo.com/wiki/index.php/Skeinforge) and [Slic3r](http://slic3r.org/). All the three components are tightly integrated into a single software package that significantly simplifies the process of setting up and managing the software. 
 
