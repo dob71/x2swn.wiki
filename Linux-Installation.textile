@@ -2,7 +2,7 @@ The Linux binary bundle comes in gzipped tar file. This is a 32bit GLIBC 2 binar
 
 Here are the basic installation steps for Linux binary distribution.
 
-* "Download":https://github.com/dob71/x2swn/downloads the latest _x2sw_vX.X.X.X.tgz_ file.
+* "Download":http://github.com/dob71/x2swn/wiki/Downloads the latest _x2sw_vX.X.X.X.tgz_ file.
 
 * Choose the install directory. When choosing keep in mind that if planning to keep several versions of the software it is better to keep the profiles "locally" i.e. within the software installation folder. That way each software copy can use its own profile. The installation should be done under the path where you will have read/write permissions (for example somewhere under your user home directory).
 
