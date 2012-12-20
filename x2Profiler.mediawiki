@@ -12,7 +12,7 @@ The x2Profiler wizard helps to select and deploy the X2SW profile for your print
 
 [[images/profiler/Image3.jpg]]
 
-4. The "local" or "in-place" profile storage mode can be turned on or off. The setting is chosen per user account. The local mode forces all the X2SW components to store and look for their configuration files under ''.x2sw'' directory in the installation folder. If the mode is ''off'' the files will be stored under ''.x2sw'' in the user home directory. Depending on the mode chosen you might be able to either share the same for all or use specific profile for each X2SW software installations running from under your user account. The profile ''Deployment Path'' for the mode chosen is displayed at the top of the page (highlighted). If you are only interested in using the ''x2Profiler'' wizard to change the storage mode then it can be closed as soon as the desired checkbox state is set. Example:
+4. The "local" or "in-place" profile storage mode can be turned on or off. The setting is chosen per user account. The local mode forces all the X2SW components to store and look for their configuration files under ''.x2sw'' directory in the installation folder. If the mode is ''off'' the files will be stored under ''.x2sw'' in the user home directory. Depending on the mode chosen you might be able to either share the same or use specific profiles for each X2SW software installation running from under your user account. The profile ''Deployment Path'' for the mode chosen is displayed at the top of the page (highlighted). If you are only interested in using the ''x2Profiler'' wizard to change the storage mode then it can be closed as soon as the desired checkbox state is set. Example:
 
 In place mode is off:
 
