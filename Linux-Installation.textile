@@ -1,6 +1,8 @@
 The Linux binary bundle comes in gzipped tar file. This is a 32bit GLIBC 2 binary distribution built under Ubuntu 10.4. The majority of the dependencies are included in the distribution. The core libraries (like libc.so.6) are expected to be available on the target system. In the case of troubles with a particular Linux flavour try to run _ldd -v path_to_app_ to see the missing dependencies. You can then either install them manually or submit a request to include in the bundle.
 
-Here are the basic installation steps for Linux binary distribution.
+If using the binary package under Ubuntu 12.4 and the Proterface UI fonts are not renederd correctly, try to install "libpango1.0-dev" (using command "sudo apt-get install libpango1.0-dev"), then run "pango-querymodules > /tmp/pango.modules" and "sudo cp /tmp/pango.modules /etc/pango/".
+
+Here are the basic installation steps for the Linux binary distribution.
 
 * "Download":http://github.com/dob71/x2swn/wiki/Downloads the latest _x2sw_vX.X.X.X.tgz_ file.
 
