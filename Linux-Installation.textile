@@ -1,6 +1,6 @@
-The Linux binary bundle comes in gzipped tar file. This is a 32bit GLIBC 2 binary distribution built under Ubuntu 10.4. The majority of the dependencies are included in the distribution. The core libraries (like libc.so.6) are expected to be available on the target system. In the case of troubles with a particular Linux flavour try to run _ldd -v path_to_app_ to see the missing dependencies. You can then either install them manually or submit a request to include in the bundle.
+The Linux binary bundle comes in gzipped tar file. This is a 32bit GLIBC 2 binary distribution built under Ubuntu 10.04. The majority of the dependencies are included in the distribution. The core libraries (like libc.so.6) are expected to be available on the target system. In the case of troubles with a particular Linux flavour try to run _ldd -v path_to_app_ to see the missing dependencies. You can then either install them manually or submit a request to include in the bundle.
 
-If using the binary package under Ubuntu 12.4 and the Proterface UI fonts are not renederd correctly, try to install "libpango1.0-dev" (using command "sudo apt-get install libpango1.0-dev"), then run "pango-querymodules > /tmp/pango.modules" and "sudo cp /tmp/pango.modules /etc/pango/".
+If using the binary package under Ubuntu 12.04 and the Proterface UI fonts are not renederd correctly, try to install "libpango1.0-dev" (using command "sudo apt-get install libpango1.0-dev"), then run "pango-querymodules > /tmp/pango.modules" and "sudo mkdir -p /etc/pango && sudo cp /tmp/pango.modules /etc/pango/". The 64 bit OS will also require fixing the pango.modules file to point to the 32bit version of the modules.
 
 Here are the basic installation steps for the Linux binary distribution.
 
