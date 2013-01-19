@@ -1,5 +1,4 @@
-The Linux binary bundle comes in gzipped tar file. This is a 32bit GLIBC 2 binary distribution built under Ubuntu 10.04. The majority of the dependencies are included in the distribution. The core libraries (like libc.so.6) are expected to be available on the target system. In the case of troubles with a particular Linux flavour try to run _ldd -v path_to_app_ to see the missing dependencies. You can then either install them manually or submit a request to include in the bundle.
-
+The Linux binary bundle comes in gzipped tar file. This is a 32bit GLIBC 2 binary distribution built under Ubuntu 10.04 (also runs under Ubuntu 12.04 both 32 and 64bit). The majority of the dependencies are included in the distribution. 
 Here are the basic installation steps for the Linux binary distribution.
 
 * "Download":http://github.com/dob71/x2swn/wiki/Downloads the latest _x2sw_vX.X.X.X.tgz_ file.
@@ -18,3 +17,7 @@ _tar -xzvf /download_path/x2sw_vX.X.X.X.tgz_ command.
 ***
 ~1. Syntax: _x2start [console] [pronterface|slic3r|skeinforge]_
 Starting with no options launches Pronterface. The "console" keyword forces the application to stay attached to the console.~
+
+Notes:
+The core libraries (like libc.so.6) are expected to be available on the target system. In the case of troubles running any of the budled applications with a particular Linux flavour try to run _ldd -v path_to_app_ to see the missing dependencies. You can then either install the missing dependencies manually or submit a request to include it in the bundle.
+Running the startup script with the "console" option might also help to diagnoze the problems.
