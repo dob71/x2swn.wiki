@@ -11,7 +11,8 @@ There are a few features and modifications that are present in the versions of t
 - Fixed a bug in the code loading GUI config in the command line mode. The command line mode was only loading the default filament INI file even if a different filament was configured for the second extruder in the GUI.
 
 ### Pronterface
-* Fixed more bugs with properly resetting the software state and warning the user if operations disrupting the printing were initiated.
+* Fixed more bugs with properly resetting the software state and warning the user if operations disrupting the printing were initiated;
+* Fixed problems with fonts rendering under Ubuntu 12.04 (should now work out of the box for both 32 and 64 bit).
 
 ### Profiles repository
 * Added generic profiles for printing on RepRap X2 with Slic3r at 0.1mm, 0.2mm, 0.3mm layer height both PLA and ABS, single and dual extruder;
