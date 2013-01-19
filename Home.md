@@ -17,5 +17,5 @@ See the following pages for more information:
 4. [[Running from Sources]]
 5. [[x2Profiler]]
 6. [[Sharing Printer Profiles]]
-7. [[X2 Advanced Features]]
+7. [[Release Notes]]
 8. [[Downloads]]
