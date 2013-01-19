@@ -10,7 +10,7 @@ _tar -xzvf /download_path/x2sw_vX.X.X.X.tgz_ command.
 
 * The _x2sw_ folder will be created and populated with the bundle files. There will be _x2sw/x2swbin_ subfolder containing all the binary distribution files and the _x2sw/x2start_ file that can be used to start the installed applications. ^1^
 
-* Change directory to the _x2sw_ and run _x2start_. By default it launches the Pronterface application. If it is the first time you start Pronterface under the user account the _x2Profiler_ wizard will be displayed and you'll be guided through the process of selecting and deploying a profile for your printer.
+* Change directory to the _x2sw_ and run _x2start_. By default it launches the Pronterface application. If it is the first time you start Pronterface under the user account the _x2Profiler_ wizard will be displayed and you'll be guided through the process of selecting and deploying a profile for your printer. ^2^
 
 * Set up the USB-Serial device name for your printer in the Pronterface application UI. The USB-serial devices are assigned names /dev/ttyUSB# or /dev/ttyACM#. If you have more than one such device Arduino web site recommends using udev magic to help finding the proper name.
 
@@ -18,6 +18,6 @@ _tar -xzvf /download_path/x2sw_vX.X.X.X.tgz_ command.
 ~1. Syntax: _x2start [console] [pronterface|slic3r|skeinforge]_
 Starting with no options launches Pronterface. The "console" keyword forces the application to stay attached to the console.~
 
-Notes:
+~2. In case any of the bundle components fail to start:
 The core libraries (like libc.so.6) are expected to be available on the target system. In the case of troubles running any of the budled applications with a particular Linux flavour try to run _ldd -v path_to_app_ to see the missing dependencies. You can then either install the missing dependencies manually or submit a request to include it in the bundle.
-Running the startup script with the "console" option might also help to diagnoze the problems.
+Running the startup script with the "console" option might also help to diagnoze the problems.~
