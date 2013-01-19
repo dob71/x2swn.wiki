@@ -1,4 +1,21 @@
-There are a few features and modifications that are present in the versions of the software coming with the X2SW bundle, but not available in the original packages. Those are mostly the special features for dual extrusion (X2SW was initially created for that), integrating the packages and/or making them work together better. 
+There are a few features and modifications that are present in the versions of the software coming with the X2SW bundle, but not available in the original packages. Those are mostly the special features for dual extrusion (X2SW was initially created for that), integrating the packages and/or making them work together better. Consult the release notes below for details.
+
+## As of X2SW v1.1.0.6
+### Slic3r
+* Upgraded the Slic3r code to v0.9.7 and made several fixes and modifications:
+- Added RepRap X2 printer flavour to Slic3r's printer types menu (selecting it disables the feature moving nozzle sideways when retracting and uses E axis coordinate reset after a custom script only if the script itself didn't set the coordinate);
+- Added option to use custom script for extruder change;
+- Made modifications to strip comments from cutom script G-code and a few other lines where it was printed without checking the "verbose" output option;
+- Moved the bridge flow rate option to filament section and allowed it to be set per extruder/filament type used;
+- Added bridge spacing multiplier option (to prevent nozzle from dragging already laid down bridge filament strings while laying down the new ones), also can be set for specifc filament type/extruder;
+- Fixed a bug in the code loading GUI config in the command line mode. The command line mode was only loading the default filament INI file even if a different filament was configured for the second extruder in the GUI.
+
+### Pronterface
+* Fixed more bugs with properly resetting the software state and warning the user if operations disrupting the printing were initiated by the user.
+
+### Profiles repository
+* Added generic profiles for printing on RepRap X2 with Slic3r at 0.1mm, 0.2mm, 0.3mm layer height both PLA and ABS, single and dual extruder;
+* Added generic profile for typical Mendel (Prusa, Max and/or single headed X2).
 
 ## As of X2SW v1.1.0.5
 ### Pronterface
