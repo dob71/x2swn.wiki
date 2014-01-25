@@ -1,5 +1,19 @@
 There are a few features and modifications that are present in the versions of the software coming with the X2SW bundle, but not available in the original packages. Those are mostly the special features for dual extrusion (X2SW was initially created for that), integrating the packages and/or making them work together better. Consult the release notes below for details.
 
+## As of X2SW v1.1.0.7
+### Skeinforge
+* Fixed several bugs that used to cause Skeinforge crashes when slicing some objects. So far after the fixes it was able to take anything thrown at it;
+* Added "Retract on Layer Change" Dimension option that forces full retract before moving Z up (necessary to force retract before switching between primary and secondary extruder during dual color prints).
+
+Note (applies to all versions): The Windows binary bundle UI might stop responding if used during Skeinforge slicing. It is not fatal and UI recovers automatically when the slicing is done. 
+
+### Pronterface
+* Changed logic to start _x2Profiler_ if running as a part of the _X2SW_ and the RC file is not in the chosen X2SW profile folder. Previously it would start the _x2Profiler_ only on the first install of the bundle;
+* Fixed _x2Profiler_ issue with access to online profiles repository.
+
+### Profiles repository
+* Added a set of profiles for printing on RepRap X2V3 dual X drive machines (SF - support for all the new features, Slic3r - conventional single extruder printing only).
+
 ## As of X2SW v1.1.0.6
 ### Slic3r
 * Upgraded the Slic3r code to v0.9.7 and made several fixes and modifications:
