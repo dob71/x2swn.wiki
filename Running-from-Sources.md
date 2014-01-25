@@ -5,4 +5,4 @@ The _X2SW_ repository can be used to run the included applications from sources.
 * Install all the Printrun dependencies (see https://github.com/dob71/x2swn/blob/master/README.printrun for details).
 * Install and compile Slic3r (see https://github.com/alexrj/Slic3r/wiki/Documentation for instructions for your platform).
 * Install the latest version of Dulwich (see http://www.samba.org/~jelmer/dulwich/ for details).
-* Start the Printrun UI (pronterface.py) and follow the instructions as the _x2Profiler_ is brought up and guides you through the printer profiles selection if it is the first time you run Printrun that came with the _X2SW_ bundle.
+* Start the Printrun UI (pronterface.py) and follow the instructions as the _x2Profiler_ is brought up and guides you through the printer profiles selection. If you used the bundle before and had chosen to share one X2SW profile between all the bundle installations on the system the profile selection step will be skipped and you'll be taken directly to the Printrun UI.
