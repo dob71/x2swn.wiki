@@ -1,16 +1,16 @@
-The Linux binary bundle comes in gzipped tar file. This is a 32bit GLIBC 2 binary distribution built under Ubuntu 10.04 (also runs under Ubuntu 12.04 both 32 and 64bit). The majority of the dependencies are included in the distribution. 
+The Linux binary bundle comes in a gzipped tar file. This is a one-fits-all binary distribution (built under Ubuntu 10.04, 32bit, GLIBC 2). It runs under variety of Linux systems (both x86 and x86_64) and requires nothing else to install. 
 Here are the basic installation steps for the Linux binary distribution.
 
 * "Download":http://github.com/dob71/x2swn/wiki/Downloads the latest _x2sw_vX.X.X.X.tgz_ file.
 
-* Choose the install directory. When choosing keep in mind that if planning to keep several versions of the software it is better to keep the profiles "locally" i.e. within the software installation folder. That way each software copy can use its own profile. The installation should be done under the path where you will have read/write permissions (for example somewhere under your user home directory).
+* Choose the install directory (home folder is recommended). 
 
-* Go to the folder chosen for the x2sw files and untar the binary distribution by running
+* Go to the folder chosen (e.g. _cd ~_) and untar the binary distribution by running
 _tar -xzvf /download_path/x2sw_vX.X.X.X.tgz_ command.
 
 * The _x2sw_ folder will be created and populated with the bundle files. There will be _x2sw/x2swbin_ subfolder containing all the binary distribution files and the _x2sw/x2start_ file that can be used to start the installed applications. ^1^
 
-* Change directory to the _x2sw_ and run _x2start_. By default it launches the Pronterface application. If it is the first time you start Pronterface under the user account the _x2Profiler_ wizard will be displayed and you'll be guided through the process of selecting and deploying a profile for your printer. ^2^
+* Change directory to the _x2sw_ and run _./x2start_. By default it launches the Pronterface application. If it is the first time you start it under the user account the _x2Profiler_ wizard will be displayed and you'll be guided through the process of selecting and deploying a profile for your printer. ^2^
 
 * Set up the USB-Serial device name for your printer in the Pronterface application UI. The USB-serial devices are assigned names /dev/ttyUSB# or /dev/ttyACM#. If you have more than one such device Arduino web site recommends using udev magic to help finding the proper name.
 
@@ -19,5 +19,5 @@ _tar -xzvf /download_path/x2sw_vX.X.X.X.tgz_ command.
 Starting with no options launches Pronterface. The "console" keyword forces the application to stay attached to the console.~
 
 ~2. In case any of the bundle components fail to start:
-The core libraries (like libc.so.6) are expected to be available on the target system. In the case of troubles running any of the budled applications with a particular Linux flavour try to run _ldd -v path_to_app_ to see the missing dependencies. You can then either install the missing dependencies manually or submit a request to include it in the bundle.
-Running the startup script with the "console" option might also help to diagnoze the problems.~
+The core libraries (like libc.so.6) are expected to be available on the target system. In the case of troubles running any of the bundled applications with a particular Linux flavor try to run _ldd -v path_to_app_binary_ to see the missing dependencies. You can then either install the missing dependencies manually or submit a request to include it in the bundle.
+Running the startup script with the "console" option might also help to diagnose the problems.~
