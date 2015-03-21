@@ -8,7 +8,7 @@ The x2Profiler wizard helps to select and deploy the X2SW profile for your print
 
 [[images/profiler/Image2.jpg]]
 
-3. At this step you can select a X2SW profile for your printer. The profiles are arranged in a tree structure. Each profile has a description provided by its author. The profiles might contain configuration files for all or some of the various software packages of the the X2SW bundle. The content of those files might determine what features are enabled or disabled. For example the X2 profiles enable the dual extrusion features in Pronterface UI that are not accessible if a Makerbot CupCake profile is selected. You'll need to select a profile to proceed to the next page.
+3. At this step you can select a X2SW profile for your printer. The profiles are arranged in a tree structure. Each profile has a description provided by its author. The profiles might contain configuration files for all or some of the various software packages of the the X2SW bundle. The content of those files might determine what features are enabled or disabled. For example the X2 profiles enable the dual extrusion features in Pronterface UI that are not accessible if a Makerbot CupCake profile is selected. You'll need to select a profile to proceed to the next page. Note that as of v1.2.0.1 only the profiles compatible with the X2SW version number are displayed by default. You still can select "Show all" checkbox to see all the available profiles.
 
 [[images/profiler/Image3.jpg]]
 
