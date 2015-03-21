@@ -1,6 +1,6 @@
 The Windows installation steps are outlined below.
 
-1. "Download":http://github.com/dob71/x2swn/wiki/Downloads the installer. If you have an older version of the X2SW bundle installed and used to store your custom profiles within the X2SW installation folder, back them up, then remove the old version of the X2SW and start the downloaded installer. 
+1. "Download":http://github.com/dob71/x2swn/wiki/Downloads the installer. If you have an older version of the X2SW bundle installed you can choose to remove it first (but it is not necessary as each new version installs into different location). If you decide to remove the older version or if you configured X2SW to store printing profiles in the home folder make sure to back them up. Then you can start the downloaded installer. 
 
 [[images/winsetup/Image1.jpg]]
 
@@ -12,7 +12,7 @@ The Windows installation steps are outlined below.
 
 [[images/winsetup/Image3.jpg]]
 
-4. If you need to install the Arduino drivers for you printer mark the appropriate one (or several of them) for the installation. At the end of the setup the drivers will be installed and you will receive a warning from Windows that the drivers files are not signed. Let it continue when that warning appears. The driver files will be "pre-installed" and when you connect your printer Windows will automatically find and install the appropriate driver. At that point a serial port will be assigned to your printer. You'll need to know the name of that port to tell the Printer manager software (Pronterface) what port to use for connecting to your printer. The name of the serial port Windows assignes can be found by examining the _Ports_ branch in the "Device Manager":http://www.computerhope.com/issues/ch000833.htm tree.
+4. If you need to install the Arduino drivers for you printer mark the appropriate one (or several of them) for the installation. As of v1.2.0.1 there's just one-for-all Arduino driver. At the end of the setup the drivers will be installed and you will receive a warning from Windows. Let it continue when that warning appears. The driver files will be "pre-installed" and when you connect your printer Windows will automatically find and install the appropriate driver. At that point a serial port will be assigned to your printer. You'll need to know the name of that port to tell the Printer manager software (Pronterface) what port to use for connecting to your printer. The name of the serial port Windows assigns can be found by examining the _Ports_ branch in the "Device Manager":http://www.computerhope.com/issues/ch000833.htm tree.
 
 [[images/winsetup/Image4.jpg]]
 
@@ -28,7 +28,7 @@ The Windows installation steps are outlined below.
 
 [[images/winsetup/Image8.jpg]]
 
-8. Observe the progress. The Arduino INF files are not signed. Let Windows proceed when the unsigned drivers warning dialog appears.
+8. Observe the progress. The Arduino INF files in X2SW v1.1.X.X are not signed (see the pictures below). Starting from v1.2.0.1 the driver is signed and the warning will show the signer information.
 
 [[images/winsetup/Image9.jpg]]
 [[images/winsetup/Image10.jpg]]
