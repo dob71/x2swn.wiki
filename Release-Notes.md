@@ -8,10 +8,10 @@ There are a few features and modifications that are present in the versions of t
 ### Slic3r
 * Upgraded Slic3r to v1.2.5 featuring lots of improvements and multiple material/object printing capabilities (available through "Settings" in plater's toolbar). 
 * (Re)applied following X2 mods:
-- Automatic loading of GUI profiles for slicing from command line;
-- RepRap X2/X2V3 printer flavor allowing to completely replace extruder change commands with custom G-code;
-- Bridge spacing multiplier option (use 1.1 to have it match Slic3r used-to-be hardcoded defaults);
-- Do not bring up save file dialog in GUI mode if output file name is explicitly set in the command line option.
+ - Automatic loading of GUI profiles for slicing from command line;
+ - RepRap X2/X2V3 printer flavor allowing to completely replace extruder change commands with custom G-code;
+ - Bridge spacing multiplier option (use 1.1 to have it match Slic3r used-to-be hardcoded defaults);
+ - Do not bring up save file dialog in GUI mode if output file name is explicitly set in the command line option.
 * GUI layout changed to avoid stacking any options horizontally, added explanation what options apply when assigning different filament to second exruder for printing support or infill.
 
 ### Pronterface
