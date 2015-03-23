@@ -1,5 +1,5 @@
 ###Latest version:
-See [[Release Notes]] for important information about the changes and potential issues!
+#####Please check [[Release Notes]] for important information about the software.
 * Windows Installer: http://sourceforge.net/projects/x2sw/files/x2sw_win_1.2.0.1.exe
 * Linix binary: http://sourceforge.net/projects/x2sw/files/x2sw_1.2.0.1.tgz
 
