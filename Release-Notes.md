@@ -1,13 +1,12 @@
 There are a few features and modifications that are present in the versions of the software coming with the X2SW bundle, but not available in the original packages. Those are mostly the special features for dual extrusion (X2SW was initially created for that), integrating the packages and/or making them work together better. Consult the release notes below for details.
 
 ## As of X2SW v1.2.0.1
-### Notes:
 #### Windows
-* If running under Windows Vista or above right-click on the Pronterface icon, choose Properties, click on the Compatibility tab and set "Windows XP (Service Pack 2)" or SP3 compatibility mode. Alternatively you can "run as administrator" or use any other means to allow the software write access under its installation folder.
-* If 3D rendering in Pronterface fails (i.e. you see errors on the console and nothing in the preview window, usually happens if running under a virtual machine) go to "Settings-Options-Viewer" and enable "Lighter 3D visualization".
+* If installing X2SW under Windows Vista or above right-click on the Pronterface icon, choose Properties, click on the Compatibility tab and set "Windows XP (Service Pack 2)" or SP3 compatibility mode before starting the app. Alternatively you can "run as administrator" or use any other means to allow the software write access under its installation folder.
+* If 3D rendering in Pronterface fails (i.e. you see errors on the console and nothing in the preview window, it usually happens if running under a virtual machine) go to "Settings-Options-Viewer" and enable "Lighter 3D visualization".
 
 #### Linux
-* Linux binary distribution is always running in "Lighter 3D visualization" mode.
+* Linux binary distribution is forced to run in "Lighter 3D visualization" mode regardless of its setting (due to compatibility issues).
 
 ### Changes:
 #### Skeinforge
@@ -40,21 +39,23 @@ There are a few features and modifications that are present in the versions of t
 * Upgraded drivers pack to one-for-all signed Arduino driver shipped w/ Arduino v1.0.6.
 
 ## As of X2SW v1.1.0.7
-### Skeinforge
+### Changes:
+#### Skeinforge
 * Fixed several bugs that used to cause Skeinforge crashes when slicing some objects. So far after the fixes it was able to take anything thrown at it;
 * Added "Retract on Layer Change" Dimension option that forces full retract before moving Z up (necessary to force retract before switching between primary and secondary extruder during dual color prints).
 
 Note (applies to all versions): The Windows binary bundle UI might stop responding if used during Skeinforge slicing. It is not fatal and UI recovers automatically when the slicing is done. 
 
-### Pronterface
+#### Pronterface
 * Changed logic to start _x2Profiler_ if running as a part of the _X2SW_ and the RC file is not in the chosen X2SW profile folder. Previously it would start the _x2Profiler_ only on the first install of the bundle;
 * Fixed _x2Profiler_ issue with access to online profiles repository.
 
-### Profiles repository
+#### Profiles repository
 * Added a set of profiles for printing on RepRap X2V3 dual X drive machines (SF - support for all the new features, Slic3r - conventional single extruder printing only).
 
 ## As of X2SW v1.1.0.6
-### Slic3r
+### Changes:
+#### Slic3r
 * Upgraded the Slic3r code to v0.9.7 and made several fixes and modifications:
 - Added RepRap X2 printer flavor to Slic3r's printer types menu (selecting it disables the feature moving nozzle sideways when retracting and uses E axis coordinate reset after a custom script only if the script itself didn't set the coordinate);
 - Added option to use custom script for extruder change;
@@ -63,24 +64,27 @@ Note (applies to all versions): The Windows binary bundle UI might stop respondi
 - Added bridge spacing multiplier option (to prevent nozzle from dragging already laid down bridge filament strings while laying down the new ones), also can be set for specifc filament type/extruder;
 - Fixed a bug in the code loading GUI config in the command line mode. The command line mode was only loading the default filament INI file even if a different filament was configured for the second extruder in the GUI.
 
-### Pronterface
+#### Pronterface
 * Fixed more bugs with properly resetting the software state and warning the user if operations disrupting the printing were initiated;
 * Fixed problems with fonts rendering under Ubuntu 12.04 (should now work out of the box for both 32 and 64 bit).
 
-### Profiles repository
+#### Profiles repository
 * Added generic profiles for printing on RepRap X2 with Slic3r at 0.1mm, 0.2mm, 0.3mm layer height both PLA and ABS, single and dual extruder;
 * Added generic profile for typical Mendel (Prusa, Max and/or single headed X2).
 
 ## As of X2SW v1.1.0.5
-### Pronterface
+### Changes:
+#### Pronterface
 * The x2Profiler application allows to select profiles from heads of local and remotes/origin branches (in addition to tags). The UI only shows branches and tags with 2 or or more levels in the path (i.e. "foo/bar", not just "bar" or "master").
 
 ## As of X2SW v1.1.0.3
-### Slic3r
+### Changes:
+#### Slic3r
 * The presets selected in Slic3r GUI (stored in slic3r.ini file) are used as defaults when slicing from the command line. That change allows to configure Slic3r presets using Printrun "Slicing Settings" menu and then slice directly from the Printrun UI. Before that the slicing with non-default Slic3r presets was only possible from its GUI and required manually opening the generated G-code file from  Printrun UI. 
 
 ## As of X2SW v1.1.0.1
-### Pronterface
+### Changes:
+#### Pronterface
 * Dual extruder support (requires enabling the feature in the .pronsolerc file);
 * Teperature graph and gauge switching between extruders if dual extrusion support is enabled;
 * X2MergeDialog for merging Skeinforge penultimate g-code for dual extruder prints (details here http://www.okob.net/projects/reprap/printing.htm).
@@ -91,9 +95,9 @@ Note (applies to all versions): The Windows binary bundle UI might stop respondi
 * Event macros for using in .prosolerc file:  OnConnect, OnDisconnect, OnReset, OnSetExt0, OnSetExt1;
 * X2SW profiles handling and x2Profiler application;
 
-### Skeinforge
+#### Skeinforge
 * Disabled automatic "dropping" of the "in-the-air" models to height 0 (required for dual extrusion slicing);
 * X2SW profiles handling.
 
-### Slic3r
+#### Slic3r
 * X2SW profiles handling.
