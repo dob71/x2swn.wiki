@@ -1,11 +1,20 @@
 There are a few features and modifications that are present in the versions of the software coming with the X2SW bundle, but not available in the original packages. Those are mostly the special features for dual extrusion (X2SW was initially created for that), integrating the packages and/or making them work together better. Consult the release notes below for details.
 
 ## As of X2SW v1.2.0.1
-### Skeinforge
+### Notes:
+#### Windows
+* If running under Windows Vista or above right-click on the Pronterface icon, choose Properties, click on the Compatibility tab and set "Windows XP (Service Pack 2)" or SP3 compatibility mode. Alternatively you can "run as administrator" or use any other means to allow the software write access under its installation folder.
+* If 3D rendering in Pronterface fails (i.e. you see errors on the console and nothing in the preview window, usually happens if running under a virtual machine) go to "Settings-Options-Viewer" and enable "Lighter 3D visualization".
+
+#### Linux
+* Linux binary distribution is always running in "Lighter 3D visualization" mode.
+
+### Changes:
+#### Skeinforge
 * Added "Disable Retract Within Infill" Dimension option that, disables all retracts within infill printing sections of G-code. It helps to minimize retract thrashing (use it with Comb plugin).
 * Fix for yet another crash showing up intermittently depending on diaphragmPeriod and number of layers in the object.
 
-### Slic3r
+#### Slic3r
 * Upgraded Slic3r to v1.2.5 featuring lots of improvements and multiple material/object printing capabilities (available through "Settings" in plater's toolbar). 
 * (Re)applied following X2 mods:
  - Automatic loading of GUI profiles for slicing from command line;
@@ -14,20 +23,20 @@ There are a few features and modifications that are present in the versions of t
  - Do not bring up save file dialog in GUI mode if output file name is explicitly set in the command line option.
 * GUI layout changed to avoid stacking any options horizontally, added explanation what options apply when assigning different filament to second exruder for printing support or infill.
 
-### Pronterface
+#### Pronterface
 * Integrated the latest (last commit 7-Nov-2014) Printrun code featuring 3D visualization. A lot of bug/crash/broken UI fixes. Some (non-working and/or not-essential) features and UI modes disabled and/or removed.
 * Optimized capturing the piped output (Skeinforge slices faster).
 * Improved monitoring capabilities for dual extruder systems. Automatic detection of Marlin X2 firmware and use of advanced M105 reporting capabilities.
 * Updated _x2Profiler_ to detect compatible profiles and also filter profiles by version string when displaying the profile tree.
 * _x2Merge_ now uses combo boxes automatically populated with names of the available alteration G-code files for picking file to insert when switching extruders. A bug fixed for G-code mixing when insert has no corresponding base layers.
 
-### Profiles repository
+#### Profiles repository
 * All the profiles were marked with version number.
 * The X2, X2V3 and Marlin generic profiles converted to load properly with v1.2.0.1 of the software.
 * All the profiles now can remember user-chosen slicer (Skeinforge or Slic3r) through reboots. 
 * The "advanced" slicing capabilities button that invokes _x2Merge_ in Skeinforge mode, changes to invoke Slic3r plater in Slic3r slicing mode (the plater-generated G-code is saved in temporary file and loaded automatically after Slic3r UI is closed).
 
-### Windows installer
+#### Windows installer
 * Upgraded drivers pack to one-for-all signed Arduino driver shipped w/ Arduino v1.0.6.
 
 ## As of X2SW v1.1.0.7
