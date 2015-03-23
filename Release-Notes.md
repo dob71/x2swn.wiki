@@ -3,7 +3,7 @@ There are a few features and modifications that are present in the versions of t
 ## As of X2SW v1.2.0.1
 #### Windows
 * If installing X2SW under Windows Vista or above right-click on the Pronterface icon, choose Properties, click on the Compatibility tab and set "Windows XP (Service Pack 2)" or SP3 compatibility mode before starting the app. Alternatively you can "run as administrator" or use any other means to allow the software write access under its installation folder.
-* If 3D rendering in Pronterface fails (i.e. you see errors on the console and nothing in the preview window) go to "Settings-Options-Viewer" and enable "Lighter 3D visualization".
+* If 3D rendering in Pronterface fails (i.e. you see errors on the console and nothing in the preview window after slicing or loading G-code) go to "Settings-Options-Viewer" and enable "Lighter 3D visualization".
 
 #### Linux
 * Linux binary distribution is forced to run in "Lighter 3D visualization" mode regardless of its setting (due to compatibility issues).
