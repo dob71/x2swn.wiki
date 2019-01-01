@@ -20,9 +20,12 @@ There are a few features and modifications that are present in the versions of t
 * Fixed SD printing cancellation bug.
 * Added settings for configuring multiple temperature presets.
 * Fixed handling of preference changes.
+* Fixed handling of preference changes.
+
+#### X2Profiler
+* Fixed Github profiles repository access issues and error reporting.
 
 #### Profiles repository
-* Fixed Github profiles repository access issues.
 * Added printing profile for Slic3r multi-color printing (was previously impossible due to a bug).
 * Added Slic3r profiles for printing with different speeds and low density (sparse).
 * Added filament profiles and temperature presets for n-vent, t-glase and alloy-910.
