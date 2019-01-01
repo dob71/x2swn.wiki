@@ -20,7 +20,7 @@ There are a few features and modifications that are present in the versions of t
 * Fixed SD printing cancellation bug.
 * Added settings for configuring multiple temperature presets.
 * Fixed handling of preference changes.
-* Fixed handling of preference changes.
+* Upgraded to Python 2.7.13.
 
 #### X2Profiler
 * Fixed Github profiles repository access issues and error reporting.
