@@ -33,6 +33,8 @@ The Windows installation steps are outlined below.
 [[images/winsetup/Image9.jpg]]
 [[images/winsetup/Image10.jpg]]
 
-9. Choose "Launch x2sw" in order to start the profile manager and/or Proterface after the installation and click the _Finish_ button. The _x2Profiler_ will be started if it is the first time you ever install the bundle under the current user account. See the _x2Profiler_ page here on GitHub or read the on-the-screen information for further instructions.
+9. Choose "Launch x2sw" in order to start the profile manager and/or Proterface after the installation and click the _Finish_ button. The _x2Profiler_ will be started if it is the first time you ever install the bundle under the current user account. See the _x2Profiler_ page here on GitHub or read the on-the-screen information for further instructions. 
+
+Note, that if installing X2SW under Windows Vista or above and planning to use "in-place" profiles storage mode (i.e. when profiles are stored in the the software installation folder) right-click on the Pronterface icon, choose Properties, click on the Compatibility tab and set "Windows XP (Service Pack 2)" or SP3 compatibility mode before starting the app. Alternatively you can "run as administrator" or use any other means to allow the software write access under its installation folder.
 
 [[images/winsetup/Image11.jpg]]
