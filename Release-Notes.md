@@ -6,7 +6,7 @@ There are a few features and modifications that are present in the versions of t
 * If 3D rendering in Pronterface fails (i.e. you see errors on the console and nothing in the preview window after slicing or loading G-code) go to "Settings-Options-Viewer" and enable "Lighter 3D visualization".
 
 #### Linux
-* Linux binary distribution is forced to run in "Lighter 3D visualization" mode regardless of its setting (due to compatibility issues).
+* Linux binary is not yet available (it's being worked on making the binary libc independent).
 
 ### Changes:
 #### Skeinforge
@@ -26,6 +26,11 @@ There are a few features and modifications that are present in the versions of t
 * Added filament profiles and temperature presets for n-vent, t-glase and alloy-910.
 
 ## As of X2SW v1.2.0.1
+#### Windows
+* See notes for v1.3.0.1
+#### Linux
+* Linux binary distribution is forced to run in "Lighter 3D visualization" mode regardless of its setting (due to compatibility issues).
+
 ### Changes:
 #### Skeinforge
 * Added "Disable Retract Within Infill" Dimension option that, disables all retracts within infill printing sections of G-code. It helps to minimize retract thrashing (use it with Comb plugin).
