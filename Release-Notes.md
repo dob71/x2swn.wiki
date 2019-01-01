@@ -1,6 +1,6 @@
 There are a few features and modifications that are present in the versions of the software coming with the X2SW bundle, but not available in the original packages. Those are mostly the special features for dual extrusion (X2SW was initially created for that), integrating the packages and/or making them work together better. Consult the release notes below for details.
 
-## As of X2SW v1.2.0.1
+## As of X2SW v1.3.0.1
 #### Windows
 * If installing X2SW under Windows Vista or above after the installation right-click on the Pronterface icon, choose Properties, click on the Compatibility tab and set "Windows XP (Service Pack 2)" or SP3 compatibility mode before starting the app. Alternatively you can "run as administrator" or use any other means to allow the software write access under its installation folder.
 * If 3D rendering in Pronterface fails (i.e. you see errors on the console and nothing in the preview window after slicing or loading G-code) go to "Settings-Options-Viewer" and enable "Lighter 3D visualization".
@@ -8,6 +8,24 @@ There are a few features and modifications that are present in the versions of t
 #### Linux
 * Linux binary distribution is forced to run in "Lighter 3D visualization" mode regardless of its setting (due to compatibility issues).
 
+### Changes:
+#### Skeinforge
+* Fixed crash when attempting to slice objects positioned above the build plate.
+
+#### Slic3r
+* Fixed broken extruder change logic bug.
+
+#### Pronterface
+* Fixed SD printing cancellation bug.
+* Added settings for configuring multiple temperature presets.
+* Fixed handling of preference changes.
+
+#### Profiles repository
+* Added printing profile for Slic3r multi-color printing (was previously impossible due to a bug).
+* Added Slic3r profiles for printing with different speeds and low density (sparse).
+* Added filament profiles and temperature presets for n-vent, t-glase and alloy-910.
+
+## As of X2SW v1.2.0.1
 ### Changes:
 #### Skeinforge
 * Added "Disable Retract Within Infill" Dimension option that, disables all retracts within infill printing sections of G-code. It helps to minimize retract thrashing (use it with Comb plugin).
