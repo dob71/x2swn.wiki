@@ -6,7 +6,7 @@ There are a few features and modifications that are present in the versions of t
 * If 3D rendering in Pronterface fails (i.e. you see errors on the console and nothing in the preview window after slicing or loading G-code) go to "Settings-Options-Viewer" and enable "Lighter 3D visualization".
 
 #### Linux
-* Linux binary is not yet available (it's being worked on making the binary libc independent).
+* Linux binary is not yet available (it's being worked on to make the binary libc independent).
 
 ### Changes:
 #### Skeinforge
