@@ -14,6 +14,7 @@ There are a few features and modifications that are present in the versions of t
 
 #### Slic3r
 * Fixed broken extruder change logic bug.
+* Fixed bug ignoring the build plate dimensions when moving to the center the object in simple (i.e. without bringing up Slic3r plater) slicing mode.
 
 #### Pronterface
 * Fixed SD printing cancellation bug.
