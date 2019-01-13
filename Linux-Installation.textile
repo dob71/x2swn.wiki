@@ -1,4 +1,4 @@
-The Linux binary bundle comes in a gzipped tar file. This is a one-fits-all binary distribution (built under Ubuntu 10.04, 32bit, GLIBC 2). It runs under variety of Linux systems (both x86 and x86_64) and requires nothing else to install. 
+The Linux binary bundle comes in a gzipped tar file. This is a one-fits-all binary distribution (built under Ubuntu 12.04, 32bit, GLIBC 2). It runs under variety of Linux systems (both x86 and x86_64) and requires nothing else to install. 
 Here are the basic installation steps for the Linux binary distribution.
 
 * "Download":http://github.com/dob71/x2swn/wiki/Downloads the latest _x2sw_vX.X.X.X.tgz_ file.
