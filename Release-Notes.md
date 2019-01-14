@@ -6,7 +6,14 @@ There are a few features and modifications that are present in the versions of t
 * If 3D rendering in Pronterface fails (i.e. you see errors on the console and nothing in the preview window after slicing or loading G-code) go to "Settings-Options-Viewer" and enable "Lighter 3D visualization".
 
 #### Linux
-* Linux binary is not yet available (it's being worked on to make the binary libc independent).
+* The Linux binary self-containment has improved in this release.
+* It's now based on Ubuntu 12.04 32bit.
+* It was tried under a few distributions and successfully run under all of them:<br/>
+  - Ubuntu 10.04.4 LTS (lucid) 32bit<br/>
+  - Fedora release 14 (Laughlin) 64bit<br/>
+  - CentOS release 6.6 (Final) 64bit<br/>
+  - Ubuntu 16.04.4 LTS (xenial) 64bit<br/>
+* At the first start in a new location it is automatically reconfigured to run from the new place.
 
 ### Changes:
 #### Skeinforge
