@@ -1,4 +1,4 @@
-The Windows installation steps are outlined below.
+The Windows installation steps are outlined below. Please see note at the bullet 3 about the installation path.
 
 1. "Download":http://github.com/dob71/x2swn/wiki/Downloads the installer. If you have an older version of the X2SW bundle installed you can choose to remove it first (but it is not necessary as each new version installs into different location). If you decide to remove the older version or if you configured X2SW to store printing profiles in the home folder make sure to back them up. Then you can start the downloaded installer. 
 
@@ -8,7 +8,9 @@ The Windows installation steps are outlined below.
 
 [[images/winsetup/Image2.jpg]]
 
-3. Choose the installation path. If you are planning to keep the configuration profiles with the bundle, choose a directory where you have permiissions to change the files.
+3. Choose the installation path (make sure to select a directory where you have permissions to change the files).
+
+Note: for Windows Vista or later install under C:\x2sw... (or some other, but not under the "C:\Program Files\..." folder). Alternatively, you can make Windows run x2sw in "Windows XP (Service Pack 2)" or SP3 Compatibility mode, run it as Administrator or use any other means to allow the x2sw software write access under its installation folder.
 
 [[images/winsetup/Image3.jpg]]
 
@@ -34,7 +36,5 @@ The Windows installation steps are outlined below.
 [[images/winsetup/Image10.jpg]]
 
 9. You can choose "Launch x2sw" before clicking the _Finish_ button in order to start the profile manager and/or Proterface right after the installation. The _x2Profiler_ will be started if it is the first time you ever install the bundle under the current user account. See the _x2Profiler_ page here on GitHub or read the on-the-screen information for further instructions. 
-
-Note, that if installing X2SW under Windows Vista or above and planning to use "in-place" profiles storage mode (i.e. when profiles are stored in the the software installation folder) you have to right-click on the Pronterface icon, choose Properties, click on the Compatibility tab and set "Windows XP (Service Pack 2)" or SP3 compatibility mode before starting the app. Alternatively you can "run as administrator" or use any other means to allow the software write access under its installation folder.
 
 [[images/winsetup/Image11.jpg]]
